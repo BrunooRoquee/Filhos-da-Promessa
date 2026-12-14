@@ -457,7 +457,7 @@ function renderDailyVerse(){
  const dayNumber=Math.floor((Date.UTC(y,m-1,d)-start)/86400000);
  const verse=dailyVerses[((dayNumber%dailyVerses.length)+dailyVerses.length)%dailyVerses.length];
  document.querySelector('#dailyVerseText').textContent=verse.text;
- document.querySelector('#dailyVerseReference').textContent=verse.ref+;
+ document.querySelector('#dailyVerseReference').textContent=verse.ref+'. Leia NAA' ;
 }
 let lastVerseDate=brasilDateKey();
 renderDailyVerse();

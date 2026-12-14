@@ -28,17 +28,16 @@ body,body *{color:#000 !important}
 }
 
 
-.brand .logo-mark{width:132px;height:68px;flex:0 0 132px;border:0;border-radius:12px;background:var(--plum);padding:7px;display:flex;align-items:center;justify-content:center}
-.brand .logo-mark img{display:block;width:100%;height:100%;object-fit:contain}
+.brand{justify-content:center}
+.brand-copy{text-align:center}
 .brand .brand-copy .kicker{font-size:16px;letter-spacing:.14em;line-height:1.35}
 .brand .brand-copy strong{display:block;font-size:22px;line-height:1.25}
 @media(max-width:560px){
- .brand{gap:10px}
- .brand .logo-mark{width:104px;height:58px;flex-basis:104px}
+ .brand{gap:10px;justify-content:center}
  .brand .brand-copy .kicker{font-size:12px}
  .brand .brand-copy strong{font-size:17px}
 }
-</style></head><body><header><div class="wrap"><div class="brand"><div class="mark logo-mark"><img src="logo-admaf.png" alt="Logo ADMAF"></div><div class="brand-copy"><div class="kicker">ADMAF · Ministério Infantil</div><strong>FILHOS DA PROMESSA</strong></div></div><h1>Escala de Aulas 2027</h1><p class="sub">Acompanhe as ministrações, conheça as professoras, os temas e os ensinamentos bíblicos preparados para nossas crianças.</p></div></header><main class="wrap"><div class="toolbar"><p id="count">Programação das ministrações</p><div class="filters"><select id="month"><option value="all">Todos os meses</option></select><select id="kind"><option value="all">Todas as atividades</option><option value="aula">Ministrações</option><option value="other">Ensaios, livre e congresso</option></select></div></div><div class="tabs"><button class="tab active" data-teacher="all">Todas</button><button class="tab" data-teacher="Beatriz">Beatriz · Domingo</button><button class="tab" data-teacher="Juliana">Juliana · Quarta-feira</button><button class="tab" id="rehearsalTab" type="button">Ensaio</button></div><section id="scheduleView"><section class="cards" id="cards"></section></section>
+</style></head><body><header><div class="wrap"><div class="brand"><div class="brand-copy"><div class="kicker">ADMAF · Ministério Infantil</div><strong>FILHOS DA PROMESSA</strong></div></div><h1>Cronograma 2027</h1><p class="sub">Acompanhe as ministrações, conheça as professoras, os temas e os ensinamentos bíblicos preparados para nossas crianças.</p></div></header><main class="wrap"><div class="toolbar"><p id="count">Programação das ministrações</p><div class="filters"><select id="month"><option value="all">Todos os meses</option></select><select id="kind"><option value="all">Todas as atividades</option><option value="aula">Ministrações</option><option value="other">Ensaios, livre e congresso</option></select></div></div><div class="tabs"><button class="tab active" data-teacher="all">Todas</button><button class="tab" data-teacher="Beatriz">Beatriz · Domingo</button><button class="tab" data-teacher="Juliana">Juliana · Quarta-feira</button><button class="tab" id="rehearsalTab" type="button">Ensaio</button></div><section id="scheduleView"><section class="cards" id="cards"></section></section>
 <section id="rehearsalView" hidden>
   <div style="margin-bottom:18px">
     <h2 style="color:var(--dark);margin:0 0 6px">Área de ensaios</h2>
